@@ -2,11 +2,11 @@
 // KONFIGURASI SUPABASE
 // ==========================================
 
-const SUPABASE_URL = "https://nwtpsdwpvrowweuxlkse.supabase.co";
+const SUPABASE_URL = "https://lksnlwimwkktgvlqvwec.supabase.co";
 
-const SUPABASE_ANON_KEY = "sb_publishable_jWbnBJFOZyPwmlGh2b4Fxw_1IsUfLLo";
+const SUPABASE_ANON_KEY = "sb_publishable_RPmJixUc26ouATK0ijT-aA_OIjSXRsz";
 
-const API_URL = "https://nwtpsdwpvrowweuxlkse.supabase.co/functions/v1/tryout-api";
+const API_URL = "https://lksnlwimwkktgvlqvwec.supabase.co/functions/v1/tryout-api";
 
 
 // ==========================================
