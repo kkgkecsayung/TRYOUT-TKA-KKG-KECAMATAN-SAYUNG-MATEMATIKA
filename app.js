@@ -1,5 +1,5 @@
 // Isi API_URL dengan URL Supabase Edge Function setelah deployment.
-const API_URL = "https://nwtpsdwpvrowweuxlkse.supabase.co/functions/v1/tryout-api";
+const API_URL = "https://lksnlwimwkktgvlqvwec.supabase.co/functions/v1/tryout-api";
 const $ = (id) => document.getElementById(id);
 
 // Pemilihan paket soal.
