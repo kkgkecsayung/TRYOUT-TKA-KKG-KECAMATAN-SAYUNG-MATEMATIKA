@@ -1,12 +1,12 @@
 /*
- * Bank soal Tryout TKA SD - Bahasa Indonesia Paket 2
- * 30 soal dikonversi dari dokumen SOAL TRYOUT TKA BAHASA INDONESIA paket 2.docx.
+ * Bank soal Tryout TKA SD - Matematika Paket 2
+ * 30 soal disusun berdasarkan kisi-kisi terbaru TKA SD (Bilangan, Pengukuran & Geometri, Aljabar/Pola, Data & Peluang).
  *
  * Struktur mengikuti questions.js Paket 1:
  * - single: jawaban tunggal; answer adalah indeks opsi (mulai dari 0)
  * - multiple: pilihan ganda kompleks; answer adalah array indeks opsi
  * - true_false: answer berisi "Benar"/"Salah" untuk tiap pernyataan
- * - passageTitle dan passage: judul dan bacaan yang ditampilkan bersama soal terkait
+ * - passageTitle dan passage: judul dan bacaan/stimulus yang ditampilkan bersama soal terkait
  *
  * File ini disiapkan sebagai bank soal Paket 2.
  * Jangan mengganti questions.js Paket 1 dengan file ini.
@@ -15,459 +15,445 @@ window.TRYOUT_QUESTIONS_PAKET_2 = [
   {
     "id": 1,
     "type": "single",
-    "passageTitle": "Pembangkit Listrik Tenaga Surya (PLTS)",
-    "passage": "Pembangkit Listrik Tenaga Surya (PLTS) merupakan salah satu solusi terbaik untuk mengatasi krisis energi masa depan. Indonesia, sebagai negara tropis, memiliki potensi energi surya yang sangat melimpah karena mendapat sinar matahari sepanjang tahun. Namun, pemanfaatan teknologi ini masih menghadapi kendala biaya investasi awal yang cukup tinggi untuk pengadaan panel surya. Pemerintah perlu memberikan insentif agar masyarakat dan industri lebih tertarik beralih ke energi bersih ini.",
-    "text": "Ide pokok paragraf di atas adalah...",
+    "text": "Hasil dari 4.525 - 1.875 + 2.350 adalah...",
     "options": [
-      "Indonesia mendapat sinar matahari sepanjang tahun.",
-      "Biaya investasi awal pengadaan panel surya sangat tinggi.",
-      "PLTS sebagai solusi krisis energi masa depan.",
-      "Insentif pemerintah untuk pengguna energi bersih."
+      "4.900",
+      "5.000",
+      "5.100",
+      "5.200"
     ],
-    "answer": 2,
-    "explanation": "Ide pokok terdapat di awal paragraf (kalimat utama), yaitu mengenai PLTS sebagai solusi krisis energi masa depan. Kalimat berikutnya merupakan kalimat penjelas."
+    "answer": 1,
+    "explanation": "Operasi penjumlahan dan pengurangan setingkat, dikerjakan dari kiri ke kanan: (4.525 - 1.875) + 2.350 = 2.650 + 2.350 = 5.000."
   },
   {
     "id": 2,
     "type": "single",
-    "passageTitle": "Pembangkit Listrik Tenaga Surya (PLTS)",
-    "passage": "Pembangkit Listrik Tenaga Surya (PLTS) merupakan salah satu solusi terbaik untuk mengatasi krisis energi masa depan. Indonesia, sebagai negara tropis, memiliki potensi energi surya yang sangat melimpah karena mendapat sinar matahari sepanjang tahun. Namun, pemanfaatan teknologi ini masih menghadapi kendala biaya investasi awal yang cukup tinggi untuk pengadaan panel surya. Pemerintah perlu memberikan insentif agar masyarakat dan industri lebih tertarik beralih ke energi bersih ini.",
-    "text": "Mengapa pemanfaatan PLTS di Indonesia masih menghadapi kendala?",
+    "text": "Suhu udara di puncak gunung pada pagi hari adalah -4°C. Saat siang hari, suhunya naik sebesar 13°C. Ketika malam tiba, suhu kembali turun 7°C. Suhu udara di puncak gunung pada malam hari adalah...",
     "options": [
-      "Karena Indonesia tidak mendapatkan sinar matahari yang cukup.",
-      "Karena biaya modal awal untuk membeli perangkat panel surya relatif mahal.",
-      "Karena masyarakat menolak beralih ke energi bersih.",
-      "Karena pemerintah melarang penggunaan energi alternatif."
+      "-2°C",
+      "2°C",
+      "4°C",
+      "16°C"
     ],
     "answer": 1,
-    "explanation": "Berdasarkan teks, kendala utama yang dihadapi adalah \"biaya investasi awal yang cukup tinggi untuk pengadaan panel surya\" (investasi awal = modal awal)."
+    "explanation": "Suhu awal = -4°C. Naik 13°C menjadi -4 + 13 = 9°C. Turun 7°C menjadi 9 - 7 = 2°C."
   },
   {
     "id": 3,
     "type": "true_false",
-    "text": "Perhatikan aspek kebahasaan berikut!",
+    "text": "Perhatikan pernyataan mengenai operasi hitung campuran bilangan cacah berikut!",
     "statements": [
       {
-        "statement": "Penulisan kalimat \"Ibu membeli pisang Ambon di pasar\" adalah salah karena kata \"Ambon\" (nama jenis buah) seharusnya ditulis dengan huruf kecil yaitu \"ambon\".",
-        "answer": "Benar"
-      }
-    ],
-    "answer": [
-      "Benar"
-    ],
-    "explanation": "Menurut pedoman ejaan (EYD), nama geografis yang digunakan sebagai nama jenis (seperti pisang ambon, jeruk bali, batik pekalongan) ditulis dengan huruf kecil."
-  },
-  {
-    "id": 4,
-    "type": "multiple",
-    "text": "Tentukan kalimat-kalimat berikut yang menggunakan kata baku secara tepat! (Jawaban benar lebih dari satu)",
-    "options": [
-      "Jadwal ujian nasional telah diumumkan kemarin.",
-      "Kakek pergi ke apotik untuk membeli obat batuk.",
-      "Ibu membeli vitamin untuk menjaga sistem imun tubuh.",
-      "Roni sering terlambat karena bus yang dinaikinya tidak antri."
-    ],
-    "answer": [
-      0,
-      2
-    ],
-    "explanation": "Kata \"jadwal\" dan \"sistem\" adalah kata baku. Sedangkan \"apotik\" salah (seharusnya apotek) dan \"antri\" salah (seharusnya antre)."
-  },
-  {
-    "id": 5,
-    "type": "single",
-    "passageTitle": "Siklus Hidup Kupu-kupu",
-    "passage": "Kupu-kupu adalah serangga yang mengalami metamorfosis sempurna. Siklus hidupnya dimulai dari telur yang menetas menjadi ulat (larva). Ulat memakan dedaunan secara rakus untuk menyimpan energi. Setelah mencapai ukuran tertentu, ulat akan membungkus dirinya menjadi kepompong (pupa). Di dalam kepompong, terjadi perubahan besar hingga akhirnya keluarlah kupu-kupu dewasa yang indah.",
-    "text": "Pernyataan yang sesuai dengan teks di atas adalah...",
-    "options": [
-      "Kupu-kupu mengalami metamorfosis tidak sempurna.",
-      "Ulat membungkus diri saat baru menetas dari telur.",
-      "Fase ulat diisi dengan memakan daun untuk menyimpan energi.",
-      "Kupu-kupu dewasa keluar langsung dari telur yang menetas."
-    ],
-    "answer": 2,
-    "explanation": "Informasi ini tertulis jelas pada kalimat ketiga: \"Ulat memakan dedaunan secara rakus untuk menyimpan energi\"."
-  },
-  {
-    "id": 6,
-    "type": "single",
-    "passageTitle": "Siklus Hidup Kupu-kupu",
-    "passage": "Kupu-kupu adalah serangga yang mengalami metamorfosis sempurna. Siklus hidupnya dimulai dari telur yang menetas menjadi ulat (larva). Ulat memakan dedaunan secara rakus untuk menyimpan energi. Setelah mencapai ukuran tertentu, ulat akan membungkus dirinya menjadi kepompong (pupa). Di dalam kepompong, terjadi perubahan besar hingga akhirnya keluarlah kupu-kupu dewasa yang indah.",
-    "text": "Apa yang akan terjadi pada siklus hidup kupu-kupu jika tanaman di sekitarnya habis akibat pestisida?",
-    "options": [
-      "Telur kupu-kupu akan menetas lebih cepat menjadi kepompong.",
-      "Ulat kekurangan makanan sehingga gagal tumbuh menjadi kepompong.",
-      "Kupu-kupu dewasa langsung muncul tanpa melalui fase ulat.",
-      "Metamorfosis tetap berjalan normal tanpa hambatan."
-    ],
-    "answer": 1,
-    "explanation": "Karena ulat memakan dedaunan untuk tumbuh dan menyimpan energi, hilangnya tanaman akan membuat ulat kelaparan dan memutus siklus hidupnya sebelum menjadi kepompong."
-  },
-  {
-    "id": 7,
-    "type": "true_false",
-    "text": "Perhatikan kalimat berikut!\n\n\"Meskipun hujan deras, Anton tetap pergi ke sekolah demi menuntut ilmu.\"",
-    "statements": [
-      {
-        "statement": "Kalimat di atas merupakan contoh dari kalimat tunggal karena hanya memiliki satu subjek dan satu predikat.",
+        "statement": "Hasil dari 120 + 80 : 4 × 5 adalah 250.",
         "answer": "Salah"
       }
     ],
     "answer": [
       "Salah"
     ],
-    "explanation": "Kalimat tersebut adalah kalimat majemuk bertingkat (hubungan konsesif/perlawanan), ditandai dengan kata hubung \"Meskipun\". Kalimat ini memiliki lebih dari satu klausa."
+    "explanation": "Pembagian dan perkalian didahulukan dari kiri: 80 : 4 = 20, lalu 20 × 5 = 100. Terakhir dijumlahkan: 120 + 100 = 220 (bukan 250)."
   },
   {
-    "id": 8,
+    "id": 4,
     "type": "multiple",
-    "text": "Pilihlah kalimat yang memuat kata bermakna konotasi (makna kiasan)! (Jawaban benar lebih dari satu)",
+    "text": "Tentukan pecahan-pecahan berikut yang nilainya setara dengan 3/4! (Jawaban benar lebih dari satu)",
     "options": [
-      "Pejabat tersebut akhirnya meja hijaukan karena kasus korupsi.",
-      "Ibu sedang menanam bunga di taman belakang.",
-      "Sang Raja Siang mulai menampakkan dirinya dari ufuk timur.",
-      "Adik sedang makan buah pisang goreng hangat."
-    ],
-    "answer": [
-      0,
-      2
-    ],
-    "explanation": "\"Meja hijau\" berarti pengadilan dan \"Raja Siang\" berarti matahari. Keduanya merupakan makna kiasan (konotasi). Sedangkan pilihan lainnya bermakna lugas (denotasi)."
-  },
-  {
-    "id": 9,
-    "type": "single",
-    "text": "Cermatilah kalimat acak berikut!\n\n1. Setelah itu, tuang air hangat ke dalam gelas.\n2. Masukkan satu sendok teh kopi dan dua sendok teh gula.\n3. Kopi hangat yang nikmat siap dihidangkan.\n4. Aduk rata menggunakan sendok hingga gula larut.\n\nUrutan petunjuk membuat kopi yang tepat adalah...",
-    "options": [
-      "2 – 1 – 3 – 4",
-      "2 – 1 – 4 – 3",
-      "1 – 2 – 4 – 3",
-      "1 – 4 – 2 – 3"
-    ],
-    "answer": 1,
-    "explanation": "Urutan logis teks prosedur: memasukkan bahan (2), menuangkan air (1), mengaduk (4), lalu menyajikan/siap dihidangkan (3)."
-  },
-  {
-    "id": 10,
-    "type": "multiple",
-    "passageTitle": "Menjaga Kebersihan Lingkungan Sekolah",
-    "passage": "Menjaga kebersihan lingkungan sekolah merupakan tanggung jawab seluruh warga sekolah, mulai dari kepala sekolah, guru, karyawan, hingga siswa. Lingkungan yang bersih akan menciptakan suasana belajar yang nyaman dan sehat. Sebaliknya, lingkungan yang kotor dapat menjadi sarang penyakit seperti demam berdarah. Langkah nyata yang dapat dilakukan adalah membuang sampah pada tempatnya dan melakukan kerja bakti secara berkala.",
-    "text": "Siapa saja yang bertanggung jawab menjaga kebersihan lingkungan sekolah berdasarkan teks? (Jawaban benar lebih dari satu)",
-    "options": [
-      "Guru dan karyawan sekolah",
-      "Semua siswa sekolah tersebut",
-      "Petugas kebersihan sekolah saja",
-      "Kepala sekolah"
+      "0,75",
+      "75%",
+      "9/16",
+      "15/20"
     ],
     "answer": [
       0,
       1,
       3
     ],
-    "explanation": "Di kalimat pertama disebutkan secara eksplisit: \"...tanggung jawab seluruh warga sekolah, mulai dari kepala sekolah, guru, karyawan, hingga siswa.\""
+    "explanation": "3/4 = 0,75 = 75%. Jika pembilang dan penyebut dikali 5 menjadi 15/20. Sedangkan 9/16 tidak senilai dengan 3/4."
   },
   {
-    "id": 11,
-    "type": "multiple",
-    "passageTitle": "Menjaga Kebersihan Lingkungan Sekolah",
-    "passage": "Menjaga kebersihan lingkungan sekolah merupakan tanggung jawab seluruh warga sekolah, mulai dari kepala sekolah, guru, karyawan, hingga siswa. Lingkungan yang bersih akan menciptakan suasana belajar yang nyaman dan sehat. Sebaliknya, lingkungan yang kotor dapat menjadi sarang penyakit seperti demam berdarah. Langkah nyata yang dapat dilakukan adalah membuang sampah pada tempatnya dan melakukan kerja bakti secara berkala.",
-    "text": "Manakah dampak positif dari lingkungan sekolah yang bersih menurut teks? (Jawaban benar lebih dari satu)",
-    "options": [
-      "Suasana belajar menjadi nyaman",
-      "Siswa mendapatkan nilai ujian yang pasti tinggi",
-      "Terhindar dari sarang penyakit seperti demam berdarah",
-      "Sekolah mendapatkan hadiah uang dari pemerintah"
-    ],
-    "answer": [
-      0,
-      2
-    ],
-    "explanation": "Teks menyebutkan bahwa lingkungan bersih menciptakan suasana belajar nyaman dan sehat (terhindar dari sarang penyakit). Nilai ujian dan hadiah uang tidak disebutkan dalam teks."
-  },
-  {
-    "id": 12,
-    "type": "true_false",
-    "text": "Perhatikan penggunaan kata depan berikut!",
-    "statements": [
-      {
-        "statement": "Penulisan kalimat \"Adik menyalin tugas di buku catatan lalu menyimpannya di dalam tas\" sudah menggunakan kata depan \"di\" secara tepat dan baku (dipisah dari kata yang mengikutinya).",
-        "answer": "Benar"
-      }
-    ],
-    "answer": [
-      "Benar"
-    ],
-    "explanation": "Kata depan \"di\" yang menunjukkan tempat (\"di buku\", \"di dalam\") wajib ditulis terpisah dari kata yang mengikutinya."
-  },
-  {
-    "id": 13,
+    "id": 5,
     "type": "single",
-    "passageTitle": "Puisi: Guruku",
-    "passage": "Guruku\nWajahmu memancarkan kesabaran\nMenuntun kami yang buta aksara\nMenjadi insan penuh karya\nEngkau adalah pelita dalam kegelapan",
-    "text": "Makna kata \"pelita\" pada puisi di atas adalah...",
+    "passageTitle": "Persediaan Beras Toko Makmur",
+    "passage": "Toko Makmur memiliki persediaan beras sebanyak 2,5 kuintal. Pada hari Senin, terjual 3/4 kuintal beras. Pada hari Selasa, terjual lagi 65 kg beras. Untuk menambah stok, pemilik toko membeli lagi 1,2 kuintal beras pada hari Rabu.",
+    "text": "Sisa persediaan beras di Toko Makmur pada hari Rabu setelah penambahan stok adalah...",
     "options": [
-      "Penghibur",
-      "Pemberi petunjuk/penerang",
-      "Penguasa",
-      "Penguji"
-    ],
-    "answer": 1,
-    "explanation": "Kata \"pelita\" secara harfiah adalah lampu/penerang. Dalam konteks puisi, pelita bermakna guru sebagai sosok yang memberi petunjuk atau menerangi ketidaktahuan siswa (kegelapan)."
-  },
-  {
-    "id": 14,
-    "type": "single",
-    "passageTitle": "Puisi: Guruku",
-    "passage": "Guruku\nWajahmu memancarkan kesabaran\nMenuntun kami yang buta aksara\nMenjadi insan penuh karya\nEngkau adalah pelita dalam kegelapan",
-    "text": "Apa amanat yang terkandung dalam puisi tersebut?",
-    "options": [
-      "Kita harus selalu membaca buku agar pintar.",
-      "Guru adalah orang yang paling ditakuti di sekolah.",
-      "Kita harus menghormati guru yang telah mendidik kita dengan sabar.",
-      "Menjadi guru adalah pekerjaan yang sangat mudah."
+      "210 kg",
+      "220 kg",
+      "230 kg",
+      "240 kg"
     ],
     "answer": 2,
-    "explanation": "Puisi tersebut menceritakan jasa besar dan kesabaran seorang guru dalam mendidik siswa, sehingga amanat yang paling tepat adalah ajakan untuk menghormati guru."
+    "explanation": "Konversi ke kg (1 kuintal = 100 kg): Awal = 250 kg. Terjual Senin = 3/4 × 100 = 75 kg. Terjual Selasa = 65 kg. Tambah stok = 120 kg. Sisa = 250 - 75 - 65 + 120 = 230 kg."
   },
   {
-    "id": 15,
+    "id": 6,
     "type": "single",
-    "text": "Penggunaan tanda baca yang tepat terdapat pada kalimat...",
+    "passageTitle": "Persediaan Beras Toko Makmur",
+    "passage": "Toko Makmur memiliki persediaan beras sebanyak 2,5 kuintal. Pada hari Senin, terjual 3/4 kuintal beras. Pada hari Selasa, terjual lagi 65 kg beras. Untuk menambah stok, pemilik toko membeli lagi 1,2 kuintal beras pada hari Rabu.",
+    "text": "Jika seluruh sisa beras pada hari Rabu akan dikemas ke dalam kantong plastik berukuran 5 kg, berapa banyak kantong plastik yang dibutuhkan?",
     "options": [
-      "Ibu membeli sayur, buah dan susu di toko.",
-      "\"Wah, indah sekali pemandangan di pantai ini!\" seru Andi.",
-      "Di mana kamu tinggal.",
-      "Andi membawa buku; pensil; dan penghapus."
-    ],
-    "answer": 1,
-    "explanation": "Kalimat B menggunakan tanda petik untuk kalimat langsung dan tanda seru untuk ungkapan kekaguman secara tepat. Pilihan A kurang koma sebelum \"dan\", pilihan C kurang tanda tanya."
-  },
-  {
-    "id": 16,
-    "type": "true_false",
-    "passageTitle": "Sampah Plastik dan Ekosistem Laut",
-    "passage": "Sampah plastik menjadi ancaman serius bagi ekosistem laut. Plastik memerlukan waktu ratusan tahun untuk terurai secara alami. Ketika sampah plastik masuk ke laut, hewan laut seperti penyu sering mengira plastik tersebut adalah ubur-ubur (makanan mereka). Akibatnya, banyak penyu yang mati karena menelan plastik.",
-    "text": "Tentukan apakah pernyataan berikut sesuai dengan isi teks!",
-    "statements": [
-      {
-        "statement": "Sampah plastik sangat mudah dan cepat terurai di dalam air laut secara alami.",
-        "answer": "Salah"
-      }
-    ],
-    "answer": [
-      "Salah"
-    ],
-    "explanation": "Berdasarkan teks, plastik memerlukan waktu yang sangat lama, yaitu \"ratusan tahun untuk terurai secara alami\"."
-  },
-  {
-    "id": 17,
-    "type": "true_false",
-    "passageTitle": "Sampah Plastik dan Ekosistem Laut",
-    "passage": "Sampah plastik menjadi ancaman serius bagi ekosistem laut. Plastik memerlukan waktu ratusan tahun untuk terurai secara alami. Ketika sampah plastik masuk ke laut, hewan laut seperti penyu sering mengira plastik tersebut adalah ubur-ubur (makanan mereka). Akibatnya, banyak penyu yang mati karena menelan plastik.",
-    "text": "Tentukan apakah pernyataan berikut sesuai dengan isi teks!",
-    "statements": [
-      {
-        "statement": "Banyak penyu mati karena salah mengira plastik sebagai makanannya (ubur-ubur).",
-        "answer": "Benar"
-      }
-    ],
-    "answer": [
-      "Benar"
-    ],
-    "explanation": "Kalimat terakhir teks mengonfirmasi bahwa penyu mengira plastik adalah ubur-ubur dan mati karena menelan plastik tersebut."
-  },
-  {
-    "id": 18,
-    "type": "multiple",
-    "text": "Manakah dari kalimat di bawah ini yang menggunakan majas personifikasi? (Jawaban benar lebih dari satu)",
-    "options": [
-      "Angin malam membisikkan ketenangan di telingaku.",
-      "Rumahnya sangat besar bak istana raja.",
-      "Nyiur melambai-lambai di tepi pantai menyapa pagi.",
-      "Suaranya menggelegar membelah angkasa."
-    ],
-    "answer": [
-      0,
-      2
-    ],
-    "explanation": "Majas personifikasi memberikan sifat manusia pada benda mati. Kata \"membisikkan\" dan \"melambai-lambai... menyapa\" adalah perilaku manusia yang disematkan pada angin dan pohon nyiur."
-  },
-  {
-    "id": 19,
-    "type": "single",
-    "passageTitle": "Kancil dan Kerbau",
-    "passage": "Di sebuah hutan, hiduplah seekor Kancil yang cerdik dan seekor Kerbau yang bertubuh besar namun mudah percaya. Suatu hari, Kerbau terperangkap dalam lumpur hidup. Ia berteriak meminta tolong. Kancil yang kebetulan lewat segera mencari tali rotan yang kuat. Dengan kecerdikannya, Kancil mengikatkan tali itu ke pohon besar dan melemparkannya ke Kerbau. Kerbau akhirnya selamat berkat bantuan Kancil. Sejak hari itu, mereka menjadi sahabat karib.",
-    "text": "Latar tempat terjadinya cerita di atas adalah...",
-    "options": [
-      "Sungai",
-      "Hutan",
-      "Sawah",
-      "Kebun"
-    ],
-    "answer": 1,
-    "explanation": "Latar tempat ditunjukkan langsung pada awal kalimat cerita: \"Di sebuah hutan...\""
-  },
-  {
-    "id": 20,
-    "type": "single",
-    "passageTitle": "Kancil dan Kerbau",
-    "passage": "Di sebuah hutan, hiduplah seekor Kancil yang cerdik dan seekor Kerbau yang bertubuh besar namun mudah percaya. Suatu hari, Kerbau terperangkap dalam lumpur hidup. Ia berteriak meminta tolong. Kancil yang kebetulan lewat segera mencari tali rotan yang kuat. Dengan kecerdikannya, Kancil mengikatkan tali itu ke pohon besar dan melemparkannya ke Kerbau. Kerbau akhirnya selamat berkat bantuan Kancil. Sejak hari itu, mereka menjadi sahabat karib.",
-    "text": "Watak tokoh Kancil dalam cerita tersebut adalah...",
-    "options": [
-      "Sombong dan licik",
-      "Cerdik dan suka menolong",
-      "Pemalas dan penakut",
-      "Bodoh dan ceroboh"
-    ],
-    "answer": 1,
-    "explanation": "Kancil disebut \"cerdik\" di awal paragraf dan watak \"suka menolong\" dibuktikan dari tindakannya yang bersusah payah menyelamatkan Kerbau yang terperangkap lumpur."
-  },
-  {
-    "id": 21,
-    "type": "multiple",
-    "text": "Perhatikan kalimat berikut:\n\n\"Budi tidak masuk sekolah karena sakit kata Roni.\"\n\nManakah perbaikan tanda baca yang benar untuk kalimat langsung di atas? (Jawaban benar lebih dari satu)",
-    "options": [
-      "\"Budi tidak masuk sekolah karena sakit,\" kata Roni.",
-      "\"Budi tidak masuk sekolah karena sakit.\" Kata Roni.",
-      "Roni berkata, \"Budi tidak masuk sekolah karena sakit.\"",
-      "Budi tidak masuk sekolah karena sakit, \"kata Roni.\""
-    ],
-    "answer": [
-      0,
-      2
-    ],
-    "explanation": "Aturan penulisan kalimat langsung: bagian kutipan diapit tanda petik dua, dan jika pengiringnya di akhir, gunakan tanda koma sebelum tanda petik penutup. Jika pengiring di awal, gunakan tanda koma sebelum petik pembuka."
-  },
-  {
-    "id": 22,
-    "type": "single",
-    "text": "Kata bercetak miring yang mengalami kesalahan ejaan terdapat pada kalimat...",
-    "options": [
-      "Kakak sedang mengurus jadwal aktivitas hariannya.",
-      "Apotek itu buka selama dua puluh empat jam.",
-      "Kami harus membuat analisa dampak lingkungan sebelum membangun gedung.",
-      "Setiap atlet wajib menjaga kebugaran fisiknya."
+      "44 kantong",
+      "45 kantong",
+      "46 kantong",
+      "48 kantong"
     ],
     "answer": 2,
-    "explanation": "Kata \"analisa\" tidak baku menurut KBBI, bentuk bakunya adalah analisis."
+    "explanation": "Sisa beras = 230 kg. Banyak kantong plastik = 230 kg : 5 kg = 46 kantong."
   },
   {
-    "id": 23,
+    "id": 7,
     "type": "true_false",
-    "text": "Perhatikan struktur surat berikut!",
+    "text": "Perhatikan sifat-sifat kelipatan dan faktor bilangan berikut!",
     "statements": [
       {
-        "statement": "Bagian surat yang berbunyi \"Dengan hormat,\" dinamakan sebagai salam pembuka dalam struktur surat resmi maupun pribadi.",
+        "statement": "Kelipatan Persekutuan Terkecil (KPK) dari 18 dan 24 adalah 72.",
         "answer": "Benar"
       }
     ],
     "answer": [
       "Benar"
     ],
-    "explanation": "\"Dengan hormat,\" atau \"Assalamualaikum,\" diposisikan sebagai frasa penyapa sebelum memulai isi surat, yang disebut sebagai salam pembuka."
+    "explanation": "Faktorisasi prima: 18 = 2 × 3² dan 24 = 2³ × 3. KPK = 2³ × 3² = 8 × 9 = 72."
   },
   {
-    "id": 24,
-    "type": "single",
-    "text": "Perhatikan kalimat-kalimat berikut!\n\n1. Doni menyiram bunga di taman.\n2. Susi menyapu halaman rumah.\n\nPenggabungan kedua kalimat di atas menjadi kalimat majemuk setara yang tepat adalah...",
-    "options": [
-      "Doni menyiram bunga di taman karena Susi menyapu halaman rumah.",
-      "Doni menyiram bunga di taman, sedangkan Susi menyapu halaman rumah.",
-      "Doni menyiram bunga di taman agar Susi menyapu halaman rumah.",
-      "Doni menyiram bunga di taman meskipun Susi menyapu halaman rumah."
-    ],
-    "answer": 1,
-    "explanation": "Kedua kalimat menunjukkan dua kegiatan yang setara tetapi berbeda (berlawanan/kontras), sehingga kata hubung (konjungsi) yang paling tepat adalah \"sedangkan\"."
-  },
-  {
-    "id": 25,
+    "id": 8,
     "type": "multiple",
-    "passageTitle": "Paragraf Deskripsi: Kucing Persia",
-    "passage": "Kucing persia milik Rara sangat menggemaskan. Bulunya putih bersih dan sangat lebat. Matanya bulat berwarna biru jernih seperti kelereng. Setiap kali dielus, ia akan mengeluarkan suara dengkuran halus sebagai tanda ia merasa nyaman.",
-    "text": "Manakah indra yang digunakan penulis untuk menggambarkan kucing tersebut dalam teks? (Jawaban benar lebih dari satu)",
+    "text": "Ibu memiliki 36 kue bolu dan 48 kue lapis yang akan dimasukkan ke dalam beberapa kotak dengan jumlah dan jenis yang sama banyak. Manakah pernyataan yang benar? (Jawaban benar lebih dari satu)",
     "options": [
-      "Indra penglihatan (mata)",
-      "Indra penciuman (hidung)",
-      "Indra pendengaran (telinga)",
-      "Indra peraba (kulit/tangan)"
+      "Jumlah kotak terbanyak yang dapat dibuat Ibu adalah 12 kotak.",
+      "Setiap kotak berisi 4 kue bolu.",
+      "Setiap kotak berisi 4 kue lapis.",
+      "Total kue di dalam setiap kotak adalah 7 buah."
     ],
     "answer": [
       0,
       2,
       3
     ],
-    "explanation": "Penglihatan digunakan untuk melihat warna bulu dan mata kucing. Pendengaran untuk mendengar suara \"dengkuran halus\". Peraba digunakan saat kucing \"dielus\"."
+    "explanation": "FPB dari 36 dan 48 adalah 12 (jumlah kotak maksimal). Isi tiap kotak: kue bolu = 36 : 12 = 3 buah; kue lapis = 48 : 12 = 4 buah. Total per kotak = 3 + 4 = 7 buah."
   },
   {
-    "id": 26,
+    "id": 9,
     "type": "single",
-    "text": "Perhatikan kalimat berikut!\n\nSiswa kelas VI mempraktekkan pembuatan magnet dengan cara induksi di laboratorium sekolah.\n\nPerbaikan kata bercetak miring yang sesuai dengan KBBI adalah...",
+    "text": "Perbandingan umur Ayah dan umur Riko adalah 7 : 2. Jika selisih umur mereka adalah 30 tahun, maka umur Riko 3 tahun yang akan datang adalah...",
     "options": [
-      "Mempraktikan",
-      "Mempraktikkan",
-      "Praktikkan",
-      "Mempraktekan"
+      "12 tahun",
+      "15 tahun",
+      "18 tahun",
+      "42 tahun"
     ],
     "answer": 1,
-    "explanation": "Kata dasar yang baku adalah praktik. Ketika diberi imbuhan me-kan, huruf 'p' tidak luruh karena diikuti konsonan 'r' (kluster), sehingga menjadi mempraktikkan (dobel 'k' karena imbuhan -kan)."
+    "explanation": "Selisih perbandingan = 7 - 2 = 5. Umur Riko sekarang = (2/5) × 30 = 12 tahun. Umur Riko 3 tahun lagi = 12 + 3 = 15 tahun."
   },
   {
-    "id": 27,
+    "id": 10,
+    "type": "single",
+    "text": "Jarak antara Kota A dan Kota B pada peta adalah 6 cm. Jika skala peta tersebut 1 : 1.500.000, maka jarak sebenarnya kedua kota adalah...",
+    "options": [
+      "9 km",
+      "90 km",
+      "900 km",
+      "9.000 km"
+    ],
+    "answer": 1,
+    "explanation": "Jarak sebenarnya = Jarak peta × Skala = 6 cm × 1.500.000 = 9.000.000 cm = 90 km."
+  },
+  {
+    "id": 11,
+    "type": "multiple",
+    "passageTitle": "Perjalanan Kereta Api",
+    "passage": "Sebuah kereta api berangkat dari Stasiun Tugu pukul 07.15 menuju Stasiun Gambir yang berjarak 510 km. Kereta tersebut melaju dengan kecepatan rata-rata 85 km/jam tanpa berhenti.",
+    "text": "Berdasarkan informasi tersebut, manakah pernyataan yang tepat? (Jawaban benar lebih dari satu)",
+    "options": [
+      "Waktu tempuh perjalanan kereta api adalah 6 jam.",
+      "Kereta api tiba di Stasiun Gambir pada pukul 13.15.",
+      "Dalam waktu 2 jam, kereta api telah menempuh jarak 170 km.",
+      "Kereta api tiba di tujuan pada pukul 14.15."
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Waktu = Jarak : Kecepatan = 510 : 85 = 6 jam. Waktu tiba = 07.15 + 6 jam = 13.15. Jarak dalam 2 jam = 85 × 2 = 170 km."
+  },
+  {
+    "id": 12,
     "type": "true_false",
-    "passageTitle": "Puisi tentang Sawah",
-    "passage": "Kulihat sawah membentang luas\nPadi menguning siap dituai\nPetani tersenyum penuh ikhlas\nBersyukur atas rezeki yang damai",
-    "text": "Perhatikan teks puisi berikut!",
+    "text": "Perhatikan pola bilangan berikut: 3, 7, 13, 21, 31, ...",
     "statements": [
       {
-        "statement": "Puisi di atas memiliki rima atau persamaan bunyi akhir bait dengan pola a-b-a-b.",
+        "statement": "Bilangan ke-7 pada pola bilangan bertingkat tersebut adalah 57.",
         "answer": "Benar"
       }
     ],
     "answer": [
       "Benar"
     ],
-    "explanation": "Bunyi akhir baris 1 (luas) sama dengan baris 3 (ikhlas) → rima 'a'. Bunyi akhir baris 2 (dituai) sama dengan baris 4 (damai) → rima 'b'. Polanya adalah silang (a-b-a-b)."
+    "explanation": "Selisih antar suku bertambah 2 secara berturut-turut (+4, +6, +8, +10, +12, +14). Suku ke-5 = 31, suku ke-6 = 31 + 12 = 43, suku ke-7 = 43 + 14 = 57."
   },
   {
-    "id": 28,
+    "id": 13,
     "type": "single",
-    "text": "Perhatikan kalimat berikut!\n\nAyah membeli pisang ambon di pasar, kemudian menyimpannya di meja makan. Kakak memakannya sampai habis karena kelaparan. Sore harinya, tetangga datang membawa buah tangan untuk kami.\n\nMakna kata ungkapan \"buah tangan\" pada kalimat di atas adalah...",
+    "text": "Sebuah taman berbentuk lingkaran memiliki diameter 28 meter. Di sekeliling taman tersebut akan ditanami pohon pucuk merah dengan jarak antar pohon 4 meter. Banyak pohon yang dibutuhkan adalah... (π = 22/7)",
     "options": [
-      "Hasil panen",
-      "Makanan pokok",
-      "Oleh-oleh",
-      "Keuntungan"
-    ],
-    "answer": 2,
-    "explanation": "Idiom atau ungkapan \"buah tangan\" artinya adalah oleh-oleh atau cendramata yang dibawa dari suatu tempat atau kunjungan."
-  },
-  {
-    "id": 29,
-    "type": "single",
-    "text": "Sinonim dari kata yang bercetak miring pada kalimat: \"Pemerintah sedang menggalakkan program penghijauan di kota besar,\" adalah...",
-    "options": [
-      "Menghentikan",
-      "Menggiatkan",
-      "Mengurangi",
-      "Membiarkan"
+      "11 pohon",
+      "22 pohon",
+      "44 pohon",
+      "88 pohon"
     ],
     "answer": 1,
-    "explanation": "Kata \"menggalakkan\" memiliki arti membangkitkan semangat, menghebatkan, atau menggiatkan suatu usaha/program agar berjalan lebih aktif."
+    "explanation": "Keliling lingkaran = π × d = (22/7) × 28 = 88 meter. Banyak pohon = Keliling : jarak = 88 : 4 = 22 pohon."
   },
   {
-    "id": 30,
-    "type": "multiple",
-    "text": "Manakah pernyataan berikut yang merupakan ciri-ciri khas dari teks fiksi (cerita rekaan)? (Jawaban benar lebih dari satu)",
+    "id": 14,
+    "type": "single",
+    "text": "Sebuah bangun gabungan terdiri dari persegi dengan panjang sisi 14 cm dan setengah lingkaran yang menempel tepat pada salah satu sisinya. Luas gabungan bangun datar tersebut adalah... (π = 22/7)",
     "options": [
-      "Memiliki unsur intrinsik seperti tokoh, alur, dan latar.",
-      "Menyajikan data dan fakta hasil penelitian ilmiah.",
-      "Bertujuan untuk menghibur pembaca melalui cerita imajinatif.",
-      "Ditulis berdasarkan fakta empiris yang dapat dibuktikan kebenarannya."
+      "196 cm²",
+      "273 cm²",
+      "350 cm²",
+      "427 cm²"
+    ],
+    "answer": 1,
+    "explanation": "Luas persegi = 14 × 14 = 196 cm². Jari-jari setengah lingkaran (r) = 14 : 2 = 7 cm. Luas setengah lingkaran = 1/2 × (22/7) × 7 × 7 = 77 cm². Luas gabungan = 196 + 77 = 273 cm²."
+  },
+  {
+    "id": 15,
+    "type": "multiple",
+    "text": "Perhatikan ciri-ciri bangun datar berikut!\n1) Memiliki 4 sisi sama panjang.\n2) Sudut-sudut yang berhadapan sama besar.\n3) Kedua diagonalnya berpotongan tegak lurus dan tidak sama panjang.\n4) Memiliki 2 simetri lipat.\n\nManakah pernyataan yang benar mengenai bangun datar tersebut? (Jawaban benar lebih dari satu)",
+    "options": [
+      "Bangun datar yang dimaksud adalah belah ketupat.",
+      "Bangun datar yang dimaksud adalah persegi.",
+      "Rumus luasnya adalah 1/2 × diagonal 1 × diagonal 2.",
+      "Semua sudutnya membentuk sudut siku-siku (90°)."
     ],
     "answer": [
       0,
       2
     ],
-    "explanation": "Teks fiksi bersifat khayalan/imajinatif dan dibangun oleh unsur intrinsik (tokoh, latar, alur, tema). Sebaliknya, teks nonfiksi didasarkan pada data, fakta ilmiah, dan empiris."
+    "explanation": "Ciri-ciri tersebut adalah sifat khusus dari belah ketupat (diagonal tidak sama panjang dan sudut tidak harus 90°). Luas belah ketupat dihitung dengan 1/2 × d1 × d2."
+  },
+  {
+    "id": 16,
+    "type": "true_false",
+    "passageTitle": "Akuarium Kaca Budi",
+    "passage": "Budi memiliki sebuah akuarium berbentuk balok dengan ukuran panjang 60 cm, lebar 40 cm, dan tinggi 50 cm. Akuarium tersebut diisi air hingga 3/4 bagian dari tingginya.",
+    "text": "Tentukan kebenaran pernyataan berikut berdasarkan ukuran akuarium Budi!",
+    "statements": [
+      {
+        "statement": "Volume air yang berada di dalam akuarium Budi adalah 90 liter.",
+        "answer": "Benar"
+      }
+    ],
+    "answer": [
+      "Benar"
+    ],
+    "explanation": "Volume penuh = 60 × 40 × 50 = 120.000 cm³ = 120 liter. Volume air = 3/4 × 120 liter = 90 liter."
+  },
+  {
+    "id": 17,
+    "type": "single",
+    "passageTitle": "Akuarium Kaca Budi",
+    "passage": "Budi memiliki sebuah akuarium berbentuk balok dengan ukuran panjang 60 cm, lebar 40 cm, dan tinggi 50 cm. Akuarium tersebut diisi air hingga 3/4 bagian dari tingginya.",
+    "text": "Berapa liter air lagi yang dibutuhkan Budi agar akuarium tersebut terisi penuh?",
+    "options": [
+      "20 liter",
+      "30 liter",
+      "40 liter",
+      "60 liter"
+    ],
+    "answer": 1,
+    "explanation": "Kekurangan air = 1 - 3/4 = 1/4 bagian. 1/4 × 120 liter = 30 liter (atau 120 liter - 90 liter = 30 liter)."
+  },
+  {
+    "id": 18,
+    "type": "single",
+    "text": "Sebuah kaleng susu berbentuk tabung memiliki jari-jari alas 7 cm dan tinggi 20 cm. Volume kaleng susu tersebut adalah... (π = 22/7)",
+    "options": [
+      "1.540 cm³",
+      "2.156 cm³",
+      "3.080 cm³",
+      "6.160 cm³"
+    ],
+    "answer": 2,
+    "explanation": "Volume tabung = π × r² × t = (22/7) × 7 × 7 × 20 = 154 × 20 = 3.080 cm³."
+  },
+  {
+    "id": 19,
+    "type": "multiple",
+    "text": "Perhatikan sifat-sifat bangun ruang prisma tegak segitiga! Manakah pernyataan yang benar? (Jawaban benar lebih dari satu)",
+    "options": [
+      "Memiliki 5 buah sisi (2 sisi segitiga dan 3 sisi persegi panjang).",
+      "Memiliki 9 buah rusuk.",
+      "Memiliki 6 buah titik sudut.",
+      "Memiliki 1 buah titik puncak."
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Prisma segitiga memiliki 5 sisi, 9 rusuk, dan 6 titik sudut. Bangun ruang yang memiliki 1 titik puncak adalah limas atau kerucut."
+  },
+  {
+    "id": 20,
+    "type": "single",
+    "text": "Pada bidang koordinat Kartesius, titik A(-3, 2), B(4, 2), dan C(4, -3) merupakan tiga titik sudut dari sebuah persegi panjang ABCD. Koordinat titik D adalah...",
+    "options": [
+      "(-3, -3)",
+      "(3, -3)",
+      "(-3, 3)",
+      "(-4, -3)"
+    ],
+    "answer": 0,
+    "explanation": "Agar membentuk persegi panjang, absis (x) titik D harus sama dengan titik A (-3), dan ordinat (y) titik D harus sama dengan titik C (-3). Jadi koordinat D adalah (-3, -3)."
+  },
+  {
+    "id": 21,
+    "type": "single",
+    "text": "Hasil pencerminan dari titik P(5, -4) terhadap sumbu-Y adalah...",
+    "options": [
+      "(-5, -4)",
+      "(5, 4)",
+      "(-5, 4)",
+      "(-4, 5)"
+    ],
+    "answer": 0,
+    "explanation": "Pencerminan titik (x, y) terhadap sumbu-Y menghasilkan bayangan (-x, y). Maka bayangan P(5, -4) adalah P'(-5, -4)."
+  },
+  {
+    "id": 22,
+    "type": "true_false",
+    "text": "Perhatikan sudut yang terbentuk pada jarum jam dinding!",
+    "statements": [
+      {
+        "statement": "Besar sudut terkecil yang dibentuk oleh jarum panjang dan jarum pendek pada pukul 04.00 adalah 120°.",
+        "answer": "Benar"
+      }
+    ],
+    "answer": [
+      "Benar"
+    ],
+    "explanation": "Setiap pergeseran 1 angka pada jam bernilai 360° : 12 = 30°. Pada pukul 04.00, jarak jarum pendek (angka 4) dan jarum panjang (angka 12) adalah 4 langkah, sehingga 4 × 30° = 120°."
+  },
+  {
+    "id": 23,
+    "type": "single",
+    "text": "Sebuah segitiga memiliki besar dua sudut masing-masing 45° dan 65°. Jenis segitiga tersebut berdasarkan besar sudutnya adalah...",
+    "options": [
+      "Segitiga siku-siku",
+      "Segitiga tumpul",
+      "Segitiga lancip",
+      "Segitiga sama sisi"
+    ],
+    "answer": 2,
+    "explanation": "Jumlah sudut segitiga = 180°. Sudut ketiga = 180° - (45° + 65°) = 70°. Karena ketiga sudutnya kurang dari 90° (45°, 65°, 70°), maka termasuk segitiga lancip."
+  },
+  {
+    "id": 24,
+    "type": "single",
+    "passageTitle": "Data Panen Buah Desa Sukamaju",
+    "passage": "Hasil panen buah di Desa Sukamaju selama tahun 2025 tercatat sebagai berikut: Mangga 45 ton, Jeruk 30 ton, Pisang 50 ton, Rambutan 25 ton, dan Durian 30 ton.",
+    "text": "Rata-rata (mean) hasil panen buah di Desa Sukamaju adalah...",
+    "options": [
+      "34 ton",
+      "35 ton",
+      "36 ton",
+      "38 ton"
+    ],
+    "answer": 2,
+    "explanation": "Total hasil panen = 45 + 30 + 50 + 25 + 30 = 180 ton. Banyak jenis buah = 5. Rata-rata = 180 : 5 = 36 ton."
+  },
+  {
+    "id": 25,
+    "type": "multiple",
+    "passageTitle": "Data Panen Buah Desa Sukamaju",
+    "passage": "Hasil panen buah di Desa Sukamaju selama tahun 2025 tercatat sebagai berikut: Mangga 45 ton, Jeruk 30 ton, Pisang 50 ton, Rambutan 25 ton, dan Durian 30 ton.",
+    "text": "Manakah pernyataan yang tepat berdasarkan data panen di atas? (Jawaban benar lebih dari satu)",
+    "options": [
+      "Modus hasil panen buah adalah Pisang.",
+      "Selisih hasil panen tertinggi dan terendah adalah 25 ton.",
+      "Persentase panen Mangga dari seluruh hasil panen adalah 25%.",
+      "Median dari data hasil panen tersebut adalah 30 ton."
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Modus (terbanyak) = Pisang (50 ton). Selisih = 50 - 25 = 25 ton. Persentase Mangga = (45/180) × 100% = 25%. Data urut: 25, 30, 30, 45, 50 -> Median (nilai tengah) = 30 ton."
+  },
+  {
+    "id": 26,
+    "type": "single",
+    "text": "Nilai ulangan Matematika 8 siswa kelas VI adalah sebagai berikut: 80, 75, 90, 85, 70, 95, 85, 80. Median dari data nilai tersebut adalah...",
+    "options": [
+      "80",
+      "82,5",
+      "85",
+      "87,5"
+    ],
+    "answer": 1,
+    "explanation": "Urutkan data dari terkecil: 70, 75, 80, 80, 85, 85, 90, 95. Karena jumlah data genap (8), median adalah rata-rata data ke-4 dan ke-5: (80 + 85) : 2 = 82,5."
+  },
+  {
+    "id": 27,
+    "type": "true_false",
+    "text": "Perhatikan percobaan pelemparan sebuah dadu bermata 6 (angka 1 sampai 6) berikut!",
+    "statements": [
+      {
+        "statement": "Peluang munculnya mata dadu bilangan prima pada sekali pelemparan adalah 1/2.",
+        "answer": "Benar"
+      }
+    ],
+    "answer": [
+      "Benar"
+    ],
+    "explanation": "Ruang sampel dadu = {1, 2, 3, 4, 5, 6} (n(S) = 6). Mata dadu prima = {2, 3, 5} (n(A) = 3). Peluang = 3/6 = 1/2."
+  },
+  {
+    "id": 28,
+    "type": "single",
+    "text": "Di dalam sebuah kotak terdapat 5 bola merah, 3 bola biru, dan 2 bola kuning. Jika diambil satu bola secara acak, peluang terambilnya bola berwarna biru adalah...",
+    "options": [
+      "0,2",
+      "0,3",
+      "0,5",
+      "0,7"
+    ],
+    "answer": 1,
+    "explanation": "Total bola = 5 + 3 + 2 = 10 bola. Banyak bola biru = 3. Peluang = 3/10 = 0,3."
+  },
+  {
+    "id": 29,
+    "type": "single",
+    "text": "Harga sebuah tas sekolah adalah Rp160.000,00. Toko memberikan diskon sebesar 15% untuk pembelian tas tersebut. Uang yang harus dibayarkan pembeli setelah mendapat diskon adalah...",
+    "options": [
+      "Rp24.000,00",
+      "Rp136.000,00",
+      "Rp144.000,00",
+      "Rp145.000,00"
+    ],
+    "answer": 1,
+    "explanation": "Besar diskon = 15% × Rp160.000 = Rp24.000. Harga bayar = Rp160.000 - Rp24.000 = Rp136.000,00."
+  },
+  {
+    "id": 30,
+    "type": "multiple",
+    "text": "Rina menabung di bank sebesar Rp800.000,00 dengan bunga tunggal 6% per tahun. Manakah pernyataan yang benar mengenai tabungan Rina? (Jawaban benar lebih dari satu)",
+    "options": [
+      "Bunga tabungan Rina selama 1 tahun adalah Rp48.000,00.",
+      "Bunga tabungan Rina selama 6 bulan adalah Rp24.000,00.",
+      "Total tabungan Rina setelah 1 tahun menjadi Rp848.000,00.",
+      "Bunga tabungan Rina setiap bulannya adalah Rp6.000,00."
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Bunga 1 tahun = 6% × Rp800.000 = Rp48.000. Bunga per bulan = Rp48.000 : 12 = Rp4.000. Bunga 6 bulan = 6 × Rp4.000 = Rp24.000. Total 1 tahun = Rp800.000 + Rp48.000 = Rp848.000."
   }
 ];
