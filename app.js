@@ -1,5 +1,5 @@
 // Isi API_URL dengan URL Supabase Edge Function setelah deployment.
-const API_URL = "https://nwtpsdwpvrowweuxlkse.supabase.co/functions/v1/tryout-api";
+const API_URL = "https://supabase.co";
 const $ = (id) => document.getElementById(id);
 
 // Pemilihan paket soal.
@@ -10,9 +10,13 @@ let activeQuestions = window.TRYOUT_QUESTIONS;
 
 function chooseTryout(number) {
   selectedTryout = number;
-  activeQuestions = number === 2
-    ? window.TRYOUT_QUESTIONS_PAKET_2
-    : window.TRYOUT_QUESTIONS;
+  if (number === 3) {
+    activeQuestions = window.TRYOUT_QUESTIONS_PAKET_3;
+  } else if (number === 2) {
+    activeQuestions = window.TRYOUT_QUESTIONS_PAKET_2;
+  } else {
+    activeQuestions = window.TRYOUT_QUESTIONS;
+  }
 
   if (!Array.isArray(activeQuestions) || activeQuestions.length !== 30) {
     alert("Bank soal Tryout " + number + " belum termuat dengan benar.");
@@ -27,6 +31,7 @@ function chooseTryout(number) {
 
 $("selectTryout1")?.addEventListener("click", () => chooseTryout(1));
 $("selectTryout2")?.addEventListener("click", () => chooseTryout(2));
+$("selectTryout3")?.addEventListener("click", () => chooseTryout(3));
 
 $("backToMenu")?.addEventListener("click", () => {
   loginCard.classList.add("hidden");
