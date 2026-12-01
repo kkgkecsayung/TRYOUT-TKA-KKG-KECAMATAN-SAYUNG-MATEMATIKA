@@ -1,5 +1,5 @@
 // Isi API_URL dengan URL Supabase Edge Function setelah deployment.
-const API_URL = "https://supabase.co";
+const API_URL = "https://nwtpsdwpvrowweuxlkse.supabase.co/functions/v1/tryout-api";
 const $ = (id) => document.getElementById(id);
 
 // Pemilihan paket soal.
@@ -27,11 +27,6 @@ function chooseTryout(number) {
   tryoutMenu.classList.add("hidden");
   loginCard.classList.remove("hidden");
   loginCard.scrollIntoView({ behavior: "smooth", block: "start" });
-}
-
-$("selectTryout1")?.addEventListener("click", () => chooseTryout(1));
-$("selectTryout2")?.addEventListener("click", () => chooseTryout(2));
-$("selectTryout3")?.addEventListener("click", () => chooseTryout(3));
 }
 
 $("selectTryout1")?.addEventListener("click", () => chooseTryout(1));
