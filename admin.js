@@ -237,7 +237,7 @@ async function loadResults() {
         r.attendance_number,
 
         // Kolom baru: Paket Tryout
-        packageLabel(r.tryout_number),
+        packageLabel(r.token),
 
         r.score == null
           ? "—"
@@ -332,7 +332,7 @@ $("csv").addEventListener(
         r.attendance_number,
 
         // Paket tryout ikut masuk ke CSV
-        packageLabel(r.tryout_number),
+        packageLabel(r.token),
 
         r.score ?? "",
 
