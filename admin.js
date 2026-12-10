@@ -191,23 +191,10 @@ $("refresh").addEventListener(
 // ==========================================
 // MENENTUKAN LABEL PAKET TRYOUT
 // ==========================================
-
 function packageLabel(value) {
-
-  const number = Number(value || 1);
-
-  if (number === 1) {
-    return "Paket 1";
-  }
-
-  if (number === 2) {
-    return "Paket 2";
-  }
-
-  if (number === 3) {
-    return "Paket 3";
-  }
-
+  const str = String(value || "1").toUpperCase();
+  const match = str.match(/\d+/);
+  const number = match ? Number(match[0]) : 1;
   return `Paket ${number}`;
 }
 
