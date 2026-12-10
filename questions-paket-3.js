@@ -1,6 +1,6 @@
 /*
- * Bank soal Tryout TKA SD - Bahasa Indonesia Paket 3
- * 30 soal latihan Tryout TKA SD/MI Bahasa Indonesia sesuai kisi-kisi terbaru.
+ * Bank soal Tryout TKA SD - Matematika Paket 3
+ * 30 soal latihan Tryout TKA SD/MI Matematika sesuai kisi-kisi terbaru.
  *
  * Struktur mengikuti questions.js Paket 1 & Paket 2:
  * - single: jawaban tunggal; answer adalah indeks opsi (mulai dari 0)
