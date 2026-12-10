@@ -91,10 +91,11 @@ h1, h2, h3, .tryout-title, .timer {
 }
 
 .logo-badge {
-  width: 105px;
-  height: 105px;
+  width: 100%;              /* Mengisi ruang maksimal yang diizinkan */
+  max-width: 480px;         /* Perbesar batas lebar (bisa dinaikkan ke 520px jika kurang besar) */
+  height: auto;             /* Tinggi otomatis menyesuaikan agar gambar tidak gepeng */
   object-fit: contain;
-  border-radius: 16px;
+  border-radius: 12px;
   filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.25));
   transition: transform 0.3s ease;
 }
