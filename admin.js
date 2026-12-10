@@ -191,10 +191,12 @@ $("refresh").addEventListener(
 // ==========================================
 // MENENTUKAN LABEL PAKET TRYOUT
 // ==========================================
+
 function packageLabel(value) {
   const str = String(value || "1").toUpperCase();
   const match = str.match(/\d+/);
   const number = match ? Number(match[0]) : 1;
+
   return `Paket ${number}`;
 }
 
@@ -236,7 +238,7 @@ async function loadResults() {
 
         r.attendance_number,
 
-        // Kolom baru: Paket Tryout
+        // Kolom Paket Tryout membaca dari r.token (PAKET-1, PAKET-2, PAKET-3, dst.)
         packageLabel(r.token),
 
         r.score == null
@@ -331,7 +333,7 @@ $("csv").addEventListener(
 
         r.attendance_number,
 
-        // Paket tryout ikut masuk ke CSV
+        // Paket tryout ikut masuk ke CSV dari r.token
         packageLabel(r.token),
 
         r.score ?? "",
