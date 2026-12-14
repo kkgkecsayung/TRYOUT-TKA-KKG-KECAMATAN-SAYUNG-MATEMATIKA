@@ -375,6 +375,64 @@ function renderReview() {
   });
 }
 
+// Fungsi membuat dan mengunduh sertifikat PDF sesuai koordinat template KKG Sayung
+function downloadCertificate(studentName, schoolName, score, tryoutNumber) {
+  if (!window.jspdf) {
+    alert("Library PDF belum siap. Pastikan koneksi internet aktif dan muat ulang halaman.");
+    return;
+  }
+
+  const { jsPDF } = window.jspdf;
+  // Ukuran halaman disesuaikan dengan rasio gambar template (280mm x 210mm / rasio 4:3)
+  const doc = new jsPDF({
+    orientation: "landscape",
+    unit: "mm",
+    format: [280, 210]
+  });
+
+  const img = new Image();
+  img.src = TEMPLATE_SERTIFIKAT;
+
+  img.onload = function () {
+    // Masukkan gambar memenuhi seluruh halaman sertifikat
+    doc.addImage(img, "PNG", 0, 0, 280, 210);
+
+    // 1. Nama Siswa (Tengah di bawah tulisan "Diberikan Kepada :")
+    doc.setFont("times", "bold");
+    doc.setFontSize(26);
+    doc.setTextColor(25, 35, 55);
+    doc.text(studentName.toUpperCase(), 140, 88.5, { align: "center" });
+
+    // 2. Asal Sekolah (Di samping kanan tulisan "Asal Sekolah :")
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(12);
+    doc.setTextColor(30, 30, 30);
+    doc.text(schoolName, 118, 98.8);
+
+    // 3. Mata Pelajaran (Di samping kanan tulisan "Mata Pelajaran :")
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(11.5);
+    doc.text("Bahasa Indonesia", 141.5, 114.2);
+
+    // 4. Paket (Di samping kanan tulisan "Paket :")
+    doc.text(`Tryout ${tryoutNumber}`, 134.5, 119.2);
+
+    // 5. Skor / Nilai (Di dalam kotak sebelah kanan tulisan "Skor / Nilai :")
+    doc.setFont("helvetica", "bold");
+    doc.setFontSize(13.5);
+    doc.setTextColor(180, 25, 25);
+    doc.text(`${score} / 100`, 136.5, 148.0);
+
+    // Unduh file PDF otomatis
+    const safeName = studentName.replace(/[^a-zA-Z0-9]/g, "_");
+    doc.save(`Sertifikat_TKA_Paket${tryoutNumber}_${safeName}.pdf`);
+  };
+
+  img.onerror = function () {
+    alert(`Gagal memuat gambar "${TEMPLATE_SERTIFIKAT}". Pastikan file gambar sudah diunggah ke repositori GitHub.`);
+  };
+}
+
 async function submitQuiz(auto=false){
  if(submitting||!attemptId)return;
  if(!auto){
