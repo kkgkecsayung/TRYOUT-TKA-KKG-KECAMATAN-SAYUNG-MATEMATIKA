@@ -2,6 +2,10 @@
 const API_URL = "https://lksnlwimwkktgvlqvwec.supabase.co/functions/v1/tryout-api";
 const $ = (id) => document.getElementById(id);
 
+// Pengaturan Sertifikat
+const KKM_SERTIFIKAT = 75; // Batas minimal nilai untuk mendapat sertifikat
+const TEMPLATE_SERTIFIKAT = "template-sertifikat.png"; // Nama file gambar sertifikat di repositori
+
 // Pemilihan paket soal.
 const tryoutMenu = $("tryoutMenu");
 const loginCard = $("loginCard");
