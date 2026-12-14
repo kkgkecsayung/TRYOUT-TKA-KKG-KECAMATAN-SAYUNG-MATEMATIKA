@@ -410,9 +410,9 @@ function downloadCertificate(studentName, schoolName, score, tryoutNumber) {
     doc.text(schoolName, 118, 98.8);
 
     // 3. Mata Pelajaran (Di samping kanan tulisan "Mata Pelajaran :")
-    doc.setFont("helvetica", "bold");
+   doc.setFont("helvetica", "bold");
     doc.setFontSize(11.5);
-    doc.text("Bahasa Indonesia", 141.5, 114.2);
+    doc.text("Matematika", 141.5, 114.2);
 
     // 4. Paket (Di samping kanan tulisan "Paket :")
     doc.text(`Tryout ${tryoutNumber}`, 134.5, 119.2);
@@ -425,7 +425,7 @@ function downloadCertificate(studentName, schoolName, score, tryoutNumber) {
 
     // Unduh file PDF otomatis
     const safeName = studentName.replace(/[^a-zA-Z0-9]/g, "_");
-    doc.save(`Sertifikat_TKA_Paket${tryoutNumber}_${safeName}.pdf`);
+    doc.save(`Sertifikat_TKA_Matematika_Paket${tryoutNumber}_${safeName}.pdf`);
   };
 
   img.onerror = function () {
@@ -443,13 +443,29 @@ async function submitQuiz(auto=false){
  try{
    const elapsed=Math.max(0,Math.floor((Date.now()-startedAt)/1000));
    const result=await api({action:"submit",attemptId,answers,elapsedSeconds:elapsed,tryoutNumber:selectedTryout});
-   $("quizCard").classList.add("hidden");$("resultCard").classList.remove("hidden");
+   $("quizCard").classList.add("hidden");
+   $("resultCard").classList.remove("hidden");
    $("resultText").textContent=`Terima kasih, ${result.name}. Nilai Anda: ${result.score}/100 (${result.correct}/30 jawaban benar).`;
-     renderReview();
+
+   // MENAMPILKAN KOTAK UCAPAN SELAMAT & TOMBOL SERTIFIKAT JIKA NILAI >= KKM
+   const certBox = $("certificateBox");
+   const downloadBtn = $("downloadCertBtn");
+   if (certBox && Number(result.score) >= KKM_SERTIFIKAT) {
+     certBox.classList.remove("hidden");
+     if (downloadBtn) {
+       downloadBtn.onclick = () => {
+         const schoolName = $("school").value.trim();
+         downloadCertificate(result.name, schoolName, result.score, selectedTryout);
+       };
+     }
+   } else if (certBox) {
+     certBox.classList.add("hidden");
+   }
+
+   renderReview();
  }catch(err){
    submitting=false;$("submitBtn").disabled=false;showMessage("quizMessage",err.message);
    if(seconds>0)timerId=setInterval(tick,1000);
  }
 }
-
 updateTimer();
